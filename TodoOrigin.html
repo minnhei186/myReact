@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+
+<div id=root></div>
+
+<div id=second>hello</div>
+
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+<script>
+  const secondRoot = document.getElementById('second');
+
+  const Nodefunc = function testRender(){
+    return React.createElement('p',null,'wow');;
+  }
+
+  ReactDOM.createRoot(secondRoot).render(React.createElement(Nodefunc,null));
+</script>
+
+
